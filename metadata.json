@@ -1,0 +1,6 @@
+{
+  "name": "Midea AC Remote",
+  "description": "Precision infrared remote replacement for Midea and YKR-T/111E air conditioners with multi-protocol engine, hardware diagnostics, and protocol discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
